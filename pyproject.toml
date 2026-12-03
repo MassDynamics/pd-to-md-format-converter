@@ -1,6 +1,6 @@
 [project]
 name = "pd-to-md-format-converter"
-version = "0.1.4b1"
+version = "0.1.4b2"
 description = "Convert Proteome Discoverer text exports (Proteins, Peptide Groups) into Mass Dynamics MD Format."
 readme = "README.md"
 requires-python = ">=3.11"

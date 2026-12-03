@@ -5,4 +5,4 @@ from .detect import detect
 from .validate import validate
 
 __all__ = ["convert", "detect", "validate", "__version__"]
-__version__ = "0.1.4b1"
+__version__ = "0.1.4b2"

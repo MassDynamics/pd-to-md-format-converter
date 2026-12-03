@@ -4,7 +4,7 @@ Converts **Proteome Discoverer (PD)** text exports into **Mass Dynamics MD Forma
 table and a peptide table, long format (one row per entity per sample), linked by
 `ProteinGroupId`. The rules are in [`docs/spec.md`](docs/spec.md).
 
-> **Beta (pre-release), v0.1.4b1.** You can start using it, but we are still verifying some
+> **Beta (pre-release), v0.1.4b2.** You can start using it, but we are still verifying some
 > things, so please check your results and let us know if you find any issues.
 
 ## Before you convert: filter in Proteome Discoverer
@@ -16,6 +16,9 @@ before you export. For example, in PD you can:
 - filter proteins and peptides by missing values;
 - remove proteins with just one peptide;
 - remove contaminants.
+
+Export the Proteins and Peptide Groups tables from the same PD results, with matching filters.
+Otherwise peptides can refer to proteins that are missing from the Proteins export.
 
 The converter takes the final export and writes it directly in MD Format. It does not filter by
 quality, missing values, number of peptides or contaminants, and it does not impute or normalise.

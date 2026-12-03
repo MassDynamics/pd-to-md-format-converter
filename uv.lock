@@ -278,7 +278,7 @@ wheels = [
 
 [[package]]
 name = "pd-to-md-format-converter"
-version = "0.1.4b1"
+version = "0.1.4b2"
 source = { editable = "." }
 dependencies = [
     { name = "pandas" },
