@@ -1,0 +1,16 @@
+ModifiedSequence	StrippedSequence	Unique	ProteinGroup	ProteinGroupId	OtherProteinGroupIds	ProteinIds	GeneNames	Description	SampleName	PeptideIntensity	Imputed	QValue	PEP	Confidence	Found_S_A	Found_run_B	Found_S_C	NSamplesHigh	NSamplesPeakFound	LocalQValue_S_A	LocalQValue_run_B	LocalQValue_S_C	PD_Modifications	PD_QuantityType
+AC(UniMod:4)DEK	ACDEK	TRUE	SYN001	1		SYN001	GENA;GENB	Synthetic protein one OS=Synthetica GN=IGNOREME	S_A	11	0	0.0001	0.01	High	High	High	High	3	0	0.001	0.002	0.003	1xCarbamidomethyl [C2]	normalized
+AC(UniMod:4)DEK	ACDEK	TRUE	SYN001	1		SYN001	GENA;GENB	Synthetic protein one OS=Synthetica GN=IGNOREME	run_B	21	0	0.0001	0.01	High	High	High	High	3	0	0.001	0.002	0.003	1xCarbamidomethyl [C2]	normalized
+AC(UniMod:4)DEK	ACDEK	TRUE	SYN001	1		SYN001	GENA;GENB	Synthetic protein one OS=Synthetica GN=IGNOREME	S_C	31	0	0.0001	0.01	High	High	High	High	3	0	0.001	0.002	0.003	1xCarbamidomethyl [C2]	normalized
+(UniMod:1)M(UniMod:35)PEPTIDEK	MPEPTIDEK	TRUE	SYN002	2		SYN002	GENC	Synthetic protein two OS=Synthetica GN=GENC	S_A	41	0	0.0002	0.02	High	High	Not Found	Peak Found	1	1	0.004	0.005	0.006	1xAcetyl [N-Term]; 1xOxidation [M1(85.5)]	normalized
+(UniMod:1)M(UniMod:35)PEPTIDEK	MPEPTIDEK	TRUE	SYN002	2		SYN002	GENC	Synthetic protein two OS=Synthetica GN=GENC	run_B		1	0.0002	0.02	High	High	Not Found	Peak Found	1	1	0.004	0.005	0.006	1xAcetyl [N-Term]; 1xOxidation [M1(85.5)]	normalized
+(UniMod:1)M(UniMod:35)PEPTIDEK	MPEPTIDEK	TRUE	SYN002	2		SYN002	GENC	Synthetic protein two OS=Synthetica GN=GENC	S_C	61	0	0.0002	0.02	High	High	Not Found	Peak Found	1	1	0.004	0.005	0.006	1xAcetyl [N-Term]; 1xOxidation [M1(85.5)]	normalized
+SHAREDK	SHAREDK	FALSE	SYN002	2	3	SYN002	GENC	Synthetic protein two OS=Synthetica GN=GENC	S_A	101	0	0.0004	0.04	High	High	High	High	3	0	0.010	0.011	0.012		normalized
+SHAREDK	SHAREDK	FALSE	SYN002	2	3	SYN002	GENC	Synthetic protein two OS=Synthetica GN=GENC	run_B	201	0	0.0004	0.04	High	High	High	High	3	0	0.010	0.011	0.012		normalized
+SHAREDK	SHAREDK	FALSE	SYN002	2	3	SYN002	GENC	Synthetic protein two OS=Synthetica GN=GENC	S_C	301	0	0.0004	0.04	High	High	High	High	3	0	0.010	0.011	0.012		normalized
+ZEROK	ZEROK	TRUE	SYN003	3		SYN003	SYN003	Synthetic protein three	S_A		1	0.0006	0.06	High	Not Found	Not Found	Not Found	0	0	0.016	0.017	0.018		normalized
+ZEROK	ZEROK	TRUE	SYN003	3		SYN003	SYN003	Synthetic protein three	run_B		1	0.0006	0.06	High	Not Found	Not Found	Not Found	0	0	0.016	0.017	0.018		normalized
+ZEROK	ZEROK	TRUE	SYN003	3		SYN003	SYN003	Synthetic protein three	S_C		1	0.0006	0.06	High	Not Found	Not Found	Not Found	0	0	0.016	0.017	0.018		normalized
+ORPHANK	ORPHANK	TRUE	SYN999	4		SYN999	SYN999		S_A	401	0	0.0005	0.05	High	High	High	High	3	0	0.013	0.014	0.015		normalized
+ORPHANK	ORPHANK	TRUE	SYN999	4		SYN999	SYN999		run_B	501	0	0.0005	0.05	High	High	High	High	3	0	0.013	0.014	0.015		normalized
+ORPHANK	ORPHANK	TRUE	SYN999	4		SYN999	SYN999		S_C	601	0	0.0005	0.05	High	High	High	High	3	0	0.013	0.014	0.015		normalized

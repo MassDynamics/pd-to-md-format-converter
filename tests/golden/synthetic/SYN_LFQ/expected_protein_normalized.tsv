@@ -1,0 +1,13 @@
+ProteinGroupId	ProteinGroup	ProteinIds	GeneNames	Description	SampleName	ProteinIntensity	Imputed	CalcPI	Contaminant	Found_S_A	Found_run_B	Found_S_C	NSamplesHigh	NSamplesPeakFound	PlaceholderProtein	PD_QuantityType
+1	SYN001	SYN001	GENA;GENB	Synthetic protein one OS=Synthetica GN=IGNOREME	S_A	110	0	5.10	False	High	Not Found	Not Found	1	0	FALSE	normalized
+1	SYN001	SYN001	GENA;GENB	Synthetic protein one OS=Synthetica GN=IGNOREME	run_B	120	0	5.10	False	High	Not Found	Not Found	1	0	FALSE	normalized
+1	SYN001	SYN001	GENA;GENB	Synthetic protein one OS=Synthetica GN=IGNOREME	S_C	130	0	5.10	False	High	Not Found	Not Found	1	0	FALSE	normalized
+2	SYN002	SYN002	GENC	Synthetic protein two OS=Synthetica GN=GENC	S_A	210	0	6.20	True	Low	High	High	2	0	FALSE	normalized
+2	SYN002	SYN002	GENC	Synthetic protein two OS=Synthetica GN=GENC	run_B	220	0	6.20	True	Low	High	High	2	0	FALSE	normalized
+2	SYN002	SYN002	GENC	Synthetic protein two OS=Synthetica GN=GENC	S_C	230	0	6.20	True	Low	High	High	2	0	FALSE	normalized
+3	SYN003	SYN003	SYN003	Synthetic protein three	S_A	310	0	7.30	False	Peak Found	Medium	Not Found	0	1	FALSE	normalized
+3	SYN003	SYN003	SYN003	Synthetic protein three	run_B	320	0	7.30	False	Peak Found	Medium	Not Found	0	1	FALSE	normalized
+3	SYN003	SYN003	SYN003	Synthetic protein three	S_C	330	0	7.30	False	Peak Found	Medium	Not Found	0	1	FALSE	normalized
+4	SYN999	SYN999	SYN999		S_A		1			Not Found	Not Found	Not Found	0	0	TRUE	normalized
+4	SYN999	SYN999	SYN999		run_B		1			Not Found	Not Found	Not Found	0	0	TRUE	normalized
+4	SYN999	SYN999	SYN999		S_C		1			Not Found	Not Found	Not Found	0	0	TRUE	normalized

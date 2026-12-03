@@ -1,0 +1,7 @@
+"Checked"	"Confidence"	"Local q-Value: F1"	"Local q-Value: F2"	"Local q-Value: F3"	"Annotated Sequence"	"Modifications"	"# Protein Groups"	"Master Protein Accessions"	"q-Value"	"Qvality q-value"	"PEP"	"Abundance: F1: Sample"	"Abundance: F2: Sample"	"Abundance: F3: Sample"	"Abundances (Normalized): F1: Sample"	"Abundances (Normalized): F2: Sample"	"Abundances (Normalized): F3: Sample"	"Found in Sample: F1: Sample"	"Found in Sample: F2: Sample"	"Found in Sample: F3: Sample"
+"False"	"High"	"0.001"	"0.002"	"0.003"	"[K].ACDEK.[L]"	"1xCarbamidomethyl [C2]"	"1"	"SYN001"	"0.0001"	"0.9"	"0.01"	"10"	"20"	"30"	"11"	"21"	"31"	"High"	"High"	"High"
+"False"	"High"	"0.004"	"0.005"	"0.006"	"[R].MPEPTIDEK.[R]"	"1xAcetyl [N-Term]; 1xOxidation [M1(85.5)]"	"1"	"SYN002"	"0.0002"	"0.8"	"0.02"	"40"	""	"60"	"41"	""	"61"	"High"	"n/a"	"Peak Found"
+"False"	"High"	"0.007"	"0.008"	"0.009"	"[R].NQPEPK.[A]"	"1xDeamidated [N/Q]"	"1"	"SYN003"	"0.0003"	"0.7"	"0.03"	"70"	"80"	"90"	"71"	"81"	"91"	"High"	"High"	"High"
+"False"	"High"	"0.010"	"0.011"	"0.012"	"[K].SHAREDK.[L]"	""	"2"	"SYN002; SYN003"	"0.0004"	"0.6"	"0.04"	"100"	"200"	"300"	"101"	"201"	"301"	"High"	"High"	"High"
+"False"	"High"	"0.013"	"0.014"	"0.015"	"[K].ORPHANK.[L]"	""	"1"	"SYN999"	"0.0005"	"0.5"	"0.05"	"400"	"500"	"600"	"401"	"501"	"601"	"High"	"High"	"High"
+"False"	"High"	"0.016"	"0.017"	"0.018"	"[R].ZEROK.[A]"	""	"1"	"SYN003"	"0.0006"	"0.4"	"0.06"	""	""	""	""	""	""	"n/a"	"n/a"	"n/a"

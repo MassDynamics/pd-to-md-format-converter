@@ -1,0 +1,7 @@
+ProteinGroupId	ProteinGroup	ProteinIds	GeneNames	Description	SampleName	ProteinIntensity	Imputed	PlaceholderProtein	PD_QuantityType
+1	SYNT01	SYNT01	TMTA	Synthetic TMT one GN=TMTA	Ctrl_1	10.5	0	FALSE	raw
+1	SYNT01	SYNT01	TMTA	Synthetic TMT one GN=TMTA	Ctrl_2	20.5	0	FALSE	raw
+1	SYNT01	SYNT01	TMTA	Synthetic TMT one GN=TMTA	Treat_1	30.5	0	FALSE	raw
+2	SYNT02	SYNT02	SYNT02	Synthetic TMT two	Ctrl_1		1	FALSE	raw
+2	SYNT02	SYNT02	SYNT02	Synthetic TMT two	Ctrl_2		1	FALSE	raw
+2	SYNT02	SYNT02	SYNT02	Synthetic TMT two	Treat_1	40.5	0	FALSE	raw

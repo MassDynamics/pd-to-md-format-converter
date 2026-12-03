@@ -1,0 +1,4 @@
+"Master"	"Accession"	"Description"	"Abundance: F1: 126, Sample"	"Abundance: F1: 127N, Sample"	"Abundance: F1: 135N, Sample"	"Abundance Ratio: (F1, 127N) / (F1, 126)"
+"IsMasterProtein"	"SYNT01"	"Synthetic TMT one GN=TMTA"	"10.5"	"20.5"	"30.5"	"1.95"
+"IsMasterProtein"	"SYNT02"	"Synthetic TMT two"	"0"	""	"40.5"	"0.5"
+"IsMasterProteinRejected"	"SYNT03"	"Synthetic TMT rejected GN=TMTC"	"1"	"2"	"3"	"2.0"

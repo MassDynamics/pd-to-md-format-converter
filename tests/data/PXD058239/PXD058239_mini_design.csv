@@ -1,0 +1,7 @@
+pd_file_id,tmt_channel,sample_name,condition
+F1,126,WT_1,WT
+F1,127N,WT_2,WT
+F1,127C,WT_3,WT
+F1,131N,Tumour_1,Tumour
+F1,131C,Tumour_2,Tumour
+F1,132N,Tumour_3,Tumour

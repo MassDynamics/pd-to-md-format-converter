@@ -1,0 +1,35 @@
+[project]
+name = "pd-to-md-format-converter"
+version = "0.1.4b1"
+description = "Convert Proteome Discoverer text exports (Proteins, Peptide Groups) into Mass Dynamics MD Format."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+classifiers = ["Development Status :: 4 - Beta"]
+dependencies = [
+    "pandas>=2.3",
+]
+
+[project.scripts]
+pd-to-md-format = "pd_to_md_format_converter.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11,<0.12"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.6",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

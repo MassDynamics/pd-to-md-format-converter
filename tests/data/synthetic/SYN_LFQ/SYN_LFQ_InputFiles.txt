@@ -1,0 +1,4 @@
+"Study File ID"	"File Name"	"Instrument Name"
+"F1"	"C:\data\run_A.raw"	"Synthetic"
+"F2"	"C:\data\run_B.raw"	"Synthetic"
+"F3"	"C:\data\run_C.raw"	"Synthetic"

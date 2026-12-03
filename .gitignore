@@ -1,0 +1,21 @@
+# Local data
+/data/
+.customer-denylist
+# Local outputs from running the CLI
+out/
+*.tsv.out
+
+# --- Python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# --- OS / editors -------------------------------------------------------------
+.DS_Store
+.idea/
+.vscode/

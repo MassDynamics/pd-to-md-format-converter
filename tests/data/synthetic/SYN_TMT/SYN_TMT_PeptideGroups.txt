@@ -1,0 +1,2 @@
+"Annotated Sequence"	"Modifications"	"Master Protein Accessions"	"Abundance: F1: 126, Sample"	"Abundance: F1: 127N, Sample"	"Abundance: F1: 135N, Sample"
+"[K].TMTPEPK.[L]"	"1xTMTpro [K7]; 1xTMTpro [N-Term]"	"SYNT01"	"1"	"2"	"3"

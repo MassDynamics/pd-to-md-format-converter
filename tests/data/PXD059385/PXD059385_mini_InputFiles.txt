@@ -1,0 +1,6 @@
+"Study File ID"	"File Name"	"Creation Date"	"RT Range [min]"	"Min. Mass [Da]"	"Instrument Name"	"Software Revision"	"Instrument Hardware"	"Ref. File ID"	"Max. Mass [Da]"
+""	"E:\proteomics data-NOV23\Nov2023 EWs proteomics analysis\AUSDCAA\AUSDCA_Acid.msf"	"12/23/2023 8:06:33 PM"	""	"0.00000"	""	"Created with Discoverer version: 3.1.0.638"	""	""	"0.00000"
+"F1"	"E:\proteomics data-NOV23\20231011_Proteomics_Singapore\AT11.raw"	"10/23/2023 6:36:52 AM"	"5.01 - 139.99"	"100.00000"	"Orbitrap Fusion"	"2.1.1565.23"	""	"F5"	"2000.00000"
+"F2"	"E:\proteomics data-NOV23\20231011_Proteomics_Singapore\AT12.raw"	"10/23/2023 9:04:39 AM"	"5.01 - 140.00"	"100.00000"	"Orbitrap Fusion"	"2.1.1565.23"	""	"F5"	"2000.00000"
+"F5"	"E:\proteomics data-NOV23\20231011_Proteomics_Singapore\AT15.raw"	"10/23/2023 4:28:11 PM"	"5.01 - 140.00"	"100.00000"	"Orbitrap Fusion"	"2.1.1565.23"	""	""	"2000.00000"
+"F7"	"E:\proteomics data-NOV23\20231011_Proteomics_Singapore\AT17.raw"	"10/24/2023 4:02:02 PM"	"5.00 - 139.99"	"100.00000"	"Orbitrap Fusion"	"2.1.1565.23"	""	"F5"	"2000.00000"

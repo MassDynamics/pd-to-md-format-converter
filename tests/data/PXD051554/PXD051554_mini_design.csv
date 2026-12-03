@@ -1,0 +1,7 @@
+pd_file_id,sample_name,condition
+F1,ARID1A_KO_Rep2,KO
+F2,ARID1A_KO_Rep3,KO
+F3,ARID1A_KO_Rep4,KO
+F4,ARID1A_WT_Rep1,WT
+F6,ARID1A_WT_Rep2,WT
+F7,ARID1A_WT_Rep4,WT

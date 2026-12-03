@@ -1,0 +1,25 @@
+ProteinGroupId	ProteinGroup	ProteinIds	GeneNames	Description	SampleName	ProteinIntensity	Imputed	CalcPI	MW_kDa	CoveragePct	NPeptides	NUniquePeptides	NPSMs	ProteinFDRConfidence	ProteinQValue	PlaceholderProtein	PD_QuantityType
+1	P02088	P02088	Hbb-b1	Hemoglobin subunit beta-1 OS=Mus musculus OX=10090 GN=Hbb-b1 PE=1 SV=2	WT_1	32441.5	0	7.65	15.8	65	9	5	475	High	0.000	FALSE	raw
+1	P02088	P02088	Hbb-b1	Hemoglobin subunit beta-1 OS=Mus musculus OX=10090 GN=Hbb-b1 PE=1 SV=2	WT_2	8680.5	0	7.65	15.8	65	9	5	475	High	0.000	FALSE	raw
+1	P02088	P02088	Hbb-b1	Hemoglobin subunit beta-1 OS=Mus musculus OX=10090 GN=Hbb-b1 PE=1 SV=2	WT_3	19604.3	0	7.65	15.8	65	9	5	475	High	0.000	FALSE	raw
+1	P02088	P02088	Hbb-b1	Hemoglobin subunit beta-1 OS=Mus musculus OX=10090 GN=Hbb-b1 PE=1 SV=2	Tumour_1	11383.9	0	7.65	15.8	65	9	5	475	High	0.000	FALSE	raw
+1	P02088	P02088	Hbb-b1	Hemoglobin subunit beta-1 OS=Mus musculus OX=10090 GN=Hbb-b1 PE=1 SV=2	Tumour_2	12917.6	0	7.65	15.8	65	9	5	475	High	0.000	FALSE	raw
+1	P02088	P02088	Hbb-b1	Hemoglobin subunit beta-1 OS=Mus musculus OX=10090 GN=Hbb-b1 PE=1 SV=2	Tumour_3	1494.5	0	7.65	15.8	65	9	5	475	High	0.000	FALSE	raw
+2	P05063	P05063	Aldoc	Fructose-bisphosphate aldolase C OS=Mus musculus OX=10090 GN=Aldoc PE=1 SV=4	WT_1	2209.0	0	7.12	39.4	60	18	13	182	High	0.000	FALSE	raw
+2	P05063	P05063	Aldoc	Fructose-bisphosphate aldolase C OS=Mus musculus OX=10090 GN=Aldoc PE=1 SV=4	WT_2	154.7	0	7.12	39.4	60	18	13	182	High	0.000	FALSE	raw
+2	P05063	P05063	Aldoc	Fructose-bisphosphate aldolase C OS=Mus musculus OX=10090 GN=Aldoc PE=1 SV=4	WT_3	328.5	0	7.12	39.4	60	18	13	182	High	0.000	FALSE	raw
+2	P05063	P05063	Aldoc	Fructose-bisphosphate aldolase C OS=Mus musculus OX=10090 GN=Aldoc PE=1 SV=4	Tumour_1	8596.2	0	7.12	39.4	60	18	13	182	High	0.000	FALSE	raw
+2	P05063	P05063	Aldoc	Fructose-bisphosphate aldolase C OS=Mus musculus OX=10090 GN=Aldoc PE=1 SV=4	Tumour_2	4417.3	0	7.12	39.4	60	18	13	182	High	0.000	FALSE	raw
+2	P05063	P05063	Aldoc	Fructose-bisphosphate aldolase C OS=Mus musculus OX=10090 GN=Aldoc PE=1 SV=4	Tumour_3	1069.0	0	7.12	39.4	60	18	13	182	High	0.000	FALSE	raw
+3	P05064	P05064	Aldoa	Fructose-bisphosphate aldolase A OS=Mus musculus OX=10090 GN=Aldoa PE=1 SV=2	WT_1	1889.9	0	8.09	39.3	57	17	12	185	High	0.000	FALSE	raw
+3	P05064	P05064	Aldoa	Fructose-bisphosphate aldolase A OS=Mus musculus OX=10090 GN=Aldoa PE=1 SV=2	WT_2	221.0	0	8.09	39.3	57	17	12	185	High	0.000	FALSE	raw
+3	P05064	P05064	Aldoa	Fructose-bisphosphate aldolase A OS=Mus musculus OX=10090 GN=Aldoa PE=1 SV=2	WT_3	621.1	0	8.09	39.3	57	17	12	185	High	0.000	FALSE	raw
+3	P05064	P05064	Aldoa	Fructose-bisphosphate aldolase A OS=Mus musculus OX=10090 GN=Aldoa PE=1 SV=2	Tumour_1	6904.5	0	8.09	39.3	57	17	12	185	High	0.000	FALSE	raw
+3	P05064	P05064	Aldoa	Fructose-bisphosphate aldolase A OS=Mus musculus OX=10090 GN=Aldoa PE=1 SV=2	Tumour_2	4128.1	0	8.09	39.3	57	17	12	185	High	0.000	FALSE	raw
+3	P05064	P05064	Aldoa	Fructose-bisphosphate aldolase A OS=Mus musculus OX=10090 GN=Aldoa PE=1 SV=2	Tumour_3	1080.8	0	8.09	39.3	57	17	12	185	High	0.000	FALSE	raw
+4	Q6PIC6	Q6PIC6	Atp1a3	Sodium/potassium-transporting ATPase subunit alpha-3 OS=Mus musculus OX=10090 GN=Atp1a3 PE=1 SV=1	WT_1	1972.3	0	5.41	111.6	42	36	20	127	High	0.000	FALSE	raw
+4	Q6PIC6	Q6PIC6	Atp1a3	Sodium/potassium-transporting ATPase subunit alpha-3 OS=Mus musculus OX=10090 GN=Atp1a3 PE=1 SV=1	WT_2	210.4	0	5.41	111.6	42	36	20	127	High	0.000	FALSE	raw
+4	Q6PIC6	Q6PIC6	Atp1a3	Sodium/potassium-transporting ATPase subunit alpha-3 OS=Mus musculus OX=10090 GN=Atp1a3 PE=1 SV=1	WT_3	429.5	0	5.41	111.6	42	36	20	127	High	0.000	FALSE	raw
+4	Q6PIC6	Q6PIC6	Atp1a3	Sodium/potassium-transporting ATPase subunit alpha-3 OS=Mus musculus OX=10090 GN=Atp1a3 PE=1 SV=1	Tumour_1	6610.2	0	5.41	111.6	42	36	20	127	High	0.000	FALSE	raw
+4	Q6PIC6	Q6PIC6	Atp1a3	Sodium/potassium-transporting ATPase subunit alpha-3 OS=Mus musculus OX=10090 GN=Atp1a3 PE=1 SV=1	Tumour_2	6007.9	0	5.41	111.6	42	36	20	127	High	0.000	FALSE	raw
+4	Q6PIC6	Q6PIC6	Atp1a3	Sodium/potassium-transporting ATPase subunit alpha-3 OS=Mus musculus OX=10090 GN=Atp1a3 PE=1 SV=1	Tumour_3	702.8	0	5.41	111.6	42	36	20	127	High	0.000	FALSE	raw

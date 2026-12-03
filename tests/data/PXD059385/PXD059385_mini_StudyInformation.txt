@@ -1,0 +1,5 @@
+"Checked"	"Sample"	"Study File ID"	"Sample Identifier"	"File Name"	"Sample Type"	"Sample Group"	"Replicate Group"	"Ratios"	"Ratios (by Bio. Rep.)"
+"False"	"S1"	"F1"	"AT11"	"E:\proteomics data-NOV23\20231011_Proteomics_Singapore\AT11.raw"	"Sample"	""	""	""	""
+"False"	"S2"	"F2"	"AT12"	"E:\proteomics data-NOV23\20231011_Proteomics_Singapore\AT12.raw"	"Sample"	""	""	""	""
+"False"	"S5"	"F5"	"AT15"	"E:\proteomics data-NOV23\20231011_Proteomics_Singapore\AT15.raw"	"Sample"	""	""	""	""
+"False"	"S7"	"F7"	"AT17"	"E:\proteomics data-NOV23\20231011_Proteomics_Singapore\AT17.raw"	"Sample"	""	""	""	""
