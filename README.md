@@ -53,6 +53,19 @@ convert(input_dir, sample_names, quantity="raw")
 | Modifications | Carbamidomethyl, Oxidation, Deamidated, TMTpro, TMT6plex, Acetyl, Phospho, incl. N-terminal | C-terminal; unknown names stop with an error; peptides with sites PD could not place are left out and logged |
 | Metadata | calc. pI, MW, coverage, counts, FDR/q-values, RT, per-sample Found in Sample and Local q-Value, PD modification text | localisation probabilities |
 
+## Running it without Python experience
+
+There are two ways to run it without scripting. You drag in a folder, edit the suggested sample
+names in Excel, press Enter, and upload the files it writes.
+
+- **Windows, standalone:** a ZIP with its own Python and pandas. Nothing to install, no admin
+  rights, no network access. Download it from
+  [Releases](https://github.com/MassDynamics/pd-to-md-format-converter/releases).
+- **Mac (or Windows with Python allowed):** [uv](https://docs.astral.sh/uv/) and one command.
+
+Step-by-step instructions for both:
+**[docs/running-the-converter.md](docs/running-the-converter.md)**.
+
 ## Usage
 
 Install [uv](https://docs.astral.sh/uv/), download this repository, and run these commands from
