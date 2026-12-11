@@ -1,0 +1,36 @@
+PD TO MD FORMAT CONVERTER (BETA): IT REQUIREMENTS
+=================================================
+
+What it is
+  A self-contained folder. It includes the official Python for Windows "embeddable"
+  distribution (python.exe, signed by the Python Software Foundation), the pandas and
+  numpy libraries, and the converter. It is started by RUN_CONVERTER.bat.
+
+Operating system
+  Windows 10 or 11, 64-bit (x86-64). Not tested on ARM Windows.
+
+Installation and permissions
+  No installer, no administrator rights, no registry changes, no services. Unzip to any
+  folder the user can write to. To remove, delete the folder.
+  The user must be allowed to run a .bat file and python.exe from that folder.
+
+Network access
+  None. The converter makes no network connections and downloads nothing.
+  Data is uploaded to Mass Dynamics separately, by the user, through the web app.
+
+Data
+  Reads the PD text exports in the folder the user chooses. Writes only into an
+  "md_format" subfolder of that folder.
+
+Disk space
+  About 110 MB unzipped (36 MB zipped), plus the converted files (roughly the size of the PD exports).
+
+Software inside the package
+  Python 3.14 (PSF licence), pandas, numpy, python-dateutil, tzdata, six (BSD/MIT/Apache
+  licences), pd-to-md-format-converter (Apache 2.0, source at
+  github.com/MassDynamics/pd-to-md-format-converter).
+
+Unsigned launcher
+  RUN_CONVERTER.bat is not code-signed. Windows SmartScreen may ask the user to confirm
+  ("More info" > "Run anyway"). If your policy blocks this, the same converter can be run
+  from any existing Python 3.11+ installation; contact Mass Dynamics.

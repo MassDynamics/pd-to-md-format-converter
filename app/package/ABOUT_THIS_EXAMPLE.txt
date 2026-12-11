@@ -1,0 +1,2 @@
+Small public example (PRIDE PXD051554, CC0 licence): 6 proteins, 15 peptides, 6 samples.
+Use it to check the converter works before running your own data. See README.txt.
