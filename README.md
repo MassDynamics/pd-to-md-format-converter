@@ -56,12 +56,18 @@ convert(input_dir, sample_names, quantity="raw")
 ## Running it without Python experience
 
 There are two ways to run it without scripting. You drag in a folder, edit the suggested sample
-names in Excel, press Enter, and upload the files it writes.
+names and conditions in Excel, press Enter, and upload the files it writes: `protein.tsv` and
+`peptide.tsv` as **MD Format**, and `experiment_design.csv` as the experiment design.
 
-- **Windows, standalone:** a ZIP with its own Python and pandas. Nothing to install, no admin
-  rights, no network access. Download it from
+- **Windows or Apple silicon Mac, standalone:** a ZIP with its own Python and pandas. Nothing to
+  install, no admin rights, no network access. Download it from
   [Releases](https://github.com/MassDynamics/pd-to-md-format-converter/releases).
 - **Mac (or Windows with Python allowed):** [uv](https://docs.astral.sh/uv/) and one command.
+
+`experiment_design.csv` carries the same sample names as the tables. Upload it as the experiment
+design rather than typing the design in: Mass Dynamics links the tables to the design by
+`sample_name`, and a design whose names differ from the tables makes the intensity step fail.
+See [the experiment design](docs/running-the-converter.md#the-experiment-design).
 
 Step-by-step instructions for both:
 **[docs/running-the-converter.md](docs/running-the-converter.md)**.

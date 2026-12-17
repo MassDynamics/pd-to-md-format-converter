@@ -1,7 +1,8 @@
 # Running the converter on Windows and Mac
 
-There are two ways to run the converter. Both produce the same `protein.tsv` and `peptide.tsv`
-for a manual **MD Format** upload to Mass Dynamics.
+There are two ways to run the converter. Both produce the same `protein.tsv`, `peptide.tsv` and
+`experiment_design.csv` for a manual **MD Format** upload to Mass Dynamics (see
+[The experiment design](#the-experiment-design)).
 
 | | Windows: standalone package | Mac (or Windows with Python allowed): uv |
 |---|---|---|
@@ -75,6 +76,30 @@ double-clicking `RUN_CONVERTER.command`.
 
 The same steps work on Windows in PowerShell if your network allows the downloads; install uv
 with `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`.
+
+## The experiment design
+
+Next to the tables, the converter writes `md_format/experiment_design.csv`, ready to add to the
+Mass Dynamics upload as the experiment design:
+
+```
+filename,sample_name,condition
+ARID1A_KO_Rep2,ARID1A_KO_Rep2,KO
+ARID1A_WT_Rep1,ARID1A_WT_Rep1,WT
+```
+
+- `filename` and `sample_name` are the sample names in `protein.tsv` and `peptide.tsv`.
+  Mass Dynamics links each table row to its sample through `sample_name`, so leave these two
+  columns as they are. If a name in the design differs from the tables (for example `r1` against
+  `r1_Hela DIA`), the upload is accepted but the intensity step fails.
+- `condition` comes from the **Condition** column of `sample_names.csv`. If you left it empty,
+  the converter warns you; fill it in here, or in `sample_names.csv` and run the converter again.
+- To change sample names, edit `sample_names.csv` and run the converter again, so the tables and
+  the design change together. Do not edit the names in the design alone.
+
+When you create the experiment in Mass Dynamics, choose **MD Format**, upload `protein.tsv` (and
+`peptide.tsv`), and upload `experiment_design.csv` at the experiment design step instead of
+typing the design in.
 
 ## After uploading
 

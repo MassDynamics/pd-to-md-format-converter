@@ -62,8 +62,10 @@ converter_log.txt into md_format.
 5. UPLOAD TO MASS DYNAMICS
 --------------------------
 Create a new experiment, choose "MD Format" as the upload type and upload protein.tsv
-(and peptide.tsv). Use experiment_design.csv as the experiment design: its sample_name
-column must match the sample names in the .tsv files exactly, or the upload fails.
+(and peptide.tsv). At the experiment design step, upload experiment_design.csv instead of
+typing the design in. It already has the same sample names as the .tsv files, which Mass
+Dynamics needs to link the two: if the names differ, the upload is accepted but the
+intensity step fails. To change names, edit sample_names.csv and run the converter again.
 
 The converter uses PD's raw Abundance values, so run Mass Dynamics' normalisation before
 comparisons.
