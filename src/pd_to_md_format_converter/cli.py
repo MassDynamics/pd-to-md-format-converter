@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 
 from .convert import convert
+from .design import write_experiment_design
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -41,6 +42,9 @@ def main(argv: list[str] | None = None) -> int:
             path = out / f"{kind}.tsv"
             df.to_csv(path, sep="\t", index=False, na_rep="")
             print(f"wrote {path} ({len(df):,} rows)")
+    design = out / "experiment_design.csv"
+    write_experiment_design(design, names)
+    print(f"wrote {design} (fill in the condition column before uploading)")
     return 0
 
 

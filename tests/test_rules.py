@@ -11,7 +11,7 @@ from pathlib import Path
 import pandas as pd
 import pytest
 
-from pd_to_md_format_converter import cli, convert
+from pd_to_md_format_converter import cli, convert, write_experiment_design
 from pd_to_md_format_converter import modifications as mods
 from pd_to_md_format_converter.inputs import (
     FOUND_IN_SAMPLE,
@@ -184,6 +184,30 @@ def test_cli_writes_the_same_tables(tmp_path):
         exp = tables[kind].astype(object).where(tables[kind].notna(), "").astype(str)
         assert list(got.columns) == list(exp.columns)
         assert len(got) == len(exp)
+
+
+def test_experiment_design_sample_name_matches_the_tables(tmp_path):
+    # MD matches the tables' SampleName to the design's sample_name, so they must be identical.
+    names = tmp_path / "s.txt"
+    names.write_text("\n".join(LFQ_NAMES))
+    assert cli.main([str(SYN_LFQ), "--samples", str(names), "--out", str(tmp_path / "o")]) == 0
+    design = pd.read_csv(tmp_path / "o" / "experiment_design.csv", dtype=str, keep_default_na=False)
+    assert list(design.columns) == ["filename", "sample_name", "condition"]
+    assert design["sample_name"].tolist() == LFQ_NAMES
+    assert design["filename"].tolist() == LFQ_NAMES
+    for kind in ("protein", "peptide"):
+        table = pd.read_csv(tmp_path / "o" / f"{kind}.tsv", sep="\t", dtype=str)
+        assert set(table["SampleName"]) == set(design["sample_name"])
+
+
+def test_experiment_design_carries_conditions(tmp_path):
+    path = tmp_path / "d.csv"
+    write_experiment_design(path, ["a 1", "b 2"], {"a 1": "WT"})
+    assert path.read_text().splitlines() == [
+        "filename,sample_name,condition",
+        "a 1,a 1,WT",
+        "b 2,b 2,",
+    ]
 
 
 def test_cli_reports_errors_without_traceback(tmp_path, capsys):

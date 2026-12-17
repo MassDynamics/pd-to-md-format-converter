@@ -28,14 +28,23 @@ downloaded. Download `pd-to-md-converter_v<version>_windows.zip` from the
    If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**.
    `example\md_format` should match `example_expected_output` (36 protein rows, 84 peptide rows).
 3. Drag your own export folder onto `RUN_CONVERTER.bat`. It creates `md_format\sample_names.csv`
-   inside that folder with suggested names. Edit the **Sample name** column in Excel, save as
-   CSV, close it, and press Enter.
-4. Upload `md_format\protein.tsv` (and `peptide.tsv`) to Mass Dynamics as **MD Format**.
+   inside that folder with suggested names. Edit the **Sample name** column and fill in the
+   **Condition** column in Excel, save as CSV, close it, and press Enter.
+4. Upload `md_format\protein.tsv` (and `peptide.tsv`) to Mass Dynamics as **MD Format**, with
+   `md_format\experiment_design.csv` as the experiment design.
    If anything goes wrong, send us `md_format\converter_log.txt`.
 
 The full user guide is [`app/package/README.txt`](../app/package/README.txt) and the IT summary
 (no install, no admin rights, no network) is
 [`app/package/IT_REQUIREMENTS.txt`](../app/package/IT_REQUIREMENTS.txt).
+
+## Mac: standalone package
+
+On an Apple silicon Mac (M1 or later), download `pd-to-md-converter_v<version>_mac.zip` from the
+[Releases page](https://github.com/MassDynamics/pd-to-md-format-converter/releases). It holds its
+own Python and pandas and needs no network. Follow `README_MAC.txt` inside it: the package is not
+signed, so it is unblocked once with `xattr -dr com.apple.quarantine <folder>`, then run by
+double-clicking `RUN_CONVERTER.command`.
 
 ## Mac: uv
 
@@ -59,8 +68,9 @@ The full user guide is [`app/package/README.txt`](../app/package/README.txt) and
    (36 protein rows, 84 peptide rows).
 5. Run the same command again and drag your own export folder in. It creates
    `md_format/sample_names.csv` inside that folder with suggested names. Edit the **Sample name**
-   column (Excel or Numbers, save as CSV), then press Enter.
-6. Upload `md_format/protein.tsv` (and `peptide.tsv`) to Mass Dynamics as **MD Format**.
+   column and fill in the **Condition** column (Excel or Numbers, save as CSV), then press Enter.
+6. Upload `md_format/protein.tsv` (and `peptide.tsv`) to Mass Dynamics as **MD Format**, with
+   `md_format/experiment_design.csv` as the experiment design.
    If anything goes wrong, send us `md_format/converter_log.txt`.
 
 The same steps work on Windows in PowerShell if your network allows the downloads; install uv

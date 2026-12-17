@@ -12,10 +12,11 @@ import sys
 from importlib.metadata import version
 from pathlib import Path
 
-from pd_to_md_format_converter import convert, detect
+from pd_to_md_format_converter import convert, detect, write_experiment_design
 
 SHEET = "sample_names.csv"
-KEY, NAME = "PD sample", "Sample name"
+DESIGN = "experiment_design.csv"
+KEY, NAME, CONDITION = "PD sample", "Sample name", "Condition"
 
 
 def ask_folder() -> Path:
@@ -25,20 +26,23 @@ def ask_folder() -> Path:
     return Path(input("> ").strip().strip("'\"").replace("\\ ", " "))
 
 
-def read_sheet(path: Path) -> dict[str, str]:
+def read_sheet(path: Path) -> tuple[dict[str, str], dict[str, str]]:
+    """PD sample -> sample name, and sample name -> condition (the Condition column is optional)."""
     # Excel may save with a BOM and, in some locales, with ';' as the separator.
     text = path.read_text(encoding="utf-8-sig")
     dialect = csv.Sniffer().sniff(text.splitlines()[0], delimiters=",;\t")
-    rows = list(csv.DictReader(io.StringIO(text), dialect=dialect))
-    return {r[KEY].strip(): (r[NAME] or "").strip() for r in rows if r.get(KEY)}
+    rows = [r for r in csv.DictReader(io.StringIO(text), dialect=dialect) if r.get(KEY)]
+    names = {r[KEY].strip(): (r[NAME] or "").strip() for r in rows}
+    conditions = {(r[NAME] or "").strip(): (r.get(CONDITION) or "").strip() for r in rows}
+    return names, conditions
 
 
 def write_sheet(path: Path, samples: list[dict]) -> None:
     with path.open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow([KEY, NAME])
+        w.writerow([KEY, NAME, CONDITION])
         for s in samples:
-            w.writerow([s["file_map_key"], s["proposed_name"] or s["file_map_key"]])
+            w.writerow([s["file_map_key"], s["proposed_name"] or s["file_map_key"], ""])
 
 
 def check_names(names: dict[str, str], samples: list[dict]) -> list[str]:
@@ -91,10 +95,11 @@ def run() -> int:
         write_sheet(sheet, info["samples"])
         print(f"\nSuggested sample names are in:\n  {sheet}")
         print("Open it in Excel, change any names in the 'Sample name' column to the names")
-        print("you want in Mass Dynamics, save it (keep CSV format), close it,")
+        print("you want in Mass Dynamics, fill in the 'Condition' column (for example WT, KO),")
+        print("save it (keep CSV format), close it,")
         input("then press Enter here to continue... ")
 
-    names = read_sheet(sheet)
+    names, conditions = read_sheet(sheet)
     errors = check_names(names, info["samples"])
     if errors:
         for e in errors:
@@ -108,7 +113,17 @@ def run() -> int:
             path = out / f"{kind}.tsv"
             tables[kind].to_csv(path, sep="\t", index=False, na_rep="")
             log.info("Wrote %s (%s rows)", path, f"{len(tables[kind]):,}")
-    print("\nDone. Upload the .tsv files in md_format to Mass Dynamics as 'MD Format'.")
+    design = out / DESIGN
+    write_experiment_design(design, list(names.values()), conditions)
+    log.info("Wrote %s", design)
+    if not all(conditions.get(n) for n in names.values()):
+        log.warning(
+            "Some samples have no condition: fill them in %s (or %s) before uploading.",
+            DESIGN,
+            SHEET,
+        )
+    print("\nDone. Upload the .tsv files in md_format to Mass Dynamics as 'MD Format',")
+    print(f"with {DESIGN} as the experiment design.")
     print(f"If anything looks wrong, send us {log_file.name} from that folder.")
     return 0
 
