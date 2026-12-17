@@ -4,7 +4,7 @@ Converts **Proteome Discoverer (PD)** text exports into **Mass Dynamics MD Forma
 table and a peptide table, long format (one row per entity per sample), linked by
 `ProteinGroupId`. The rules are in [`docs/spec.md`](docs/spec.md).
 
-> **Beta (pre-release), v0.1.4b2.** You can start using it, but we are still verifying some
+> **Beta (pre-release), v0.1.4b3.** You can start using it, but we are still verifying some
 > things, so please check your results and let us know if you find any issues.
 
 ## Before you convert: filter in Proteome Discoverer
@@ -39,7 +39,7 @@ PD export folder (Proteins.txt, PeptideGroups.txt, StudyInformation.txt or desig
 convert(input_dir, sample_names, quantity="raw")
         ──► {"protein": DataFrame, "peptide": DataFrame | None}   (pure: writes nothing)
         │
-        └─ CLI writes protein.tsv / peptide.tsv for a manual "MD Format" upload
+        └─ CLI writes protein.tsv / peptide.tsv / experiment_design.csv for a manual "MD Format" upload
 ```
 
 ## What it supports
@@ -56,12 +56,18 @@ convert(input_dir, sample_names, quantity="raw")
 ## Running it without Python experience
 
 There are two ways to run it without scripting. You drag in a folder, edit the suggested sample
-names in Excel, press Enter, and upload the files it writes.
+names and conditions in Excel, press Enter, and upload the files it writes: `protein.tsv` and
+`peptide.tsv` as **MD Format**, and `experiment_design.csv` as the experiment design.
 
-- **Windows, standalone:** a ZIP with its own Python and pandas. Nothing to install, no admin
-  rights, no network access. Download it from
+- **Windows or Apple silicon Mac, standalone:** a ZIP with its own Python and pandas. Nothing to
+  install, no admin rights, no network access. Download it from
   [Releases](https://github.com/MassDynamics/pd-to-md-format-converter/releases).
 - **Mac (or Windows with Python allowed):** [uv](https://docs.astral.sh/uv/) and one command.
+
+`experiment_design.csv` carries the same sample names as the tables. Upload it as the experiment
+design rather than typing the design in: Mass Dynamics links the tables to the design by
+`sample_name`, and a design whose names differ from the tables makes the intensity step fail.
+See [the experiment design](docs/running-the-converter.md#the-experiment-design).
 
 Step-by-step instructions for both:
 **[docs/running-the-converter.md](docs/running-the-converter.md)**.
@@ -79,6 +85,9 @@ uv run pd-to-md-format <input_dir> --samples samples.txt --out out/ [--quantity 
 - `input_dir`: one folder with the PD exports (and a `design.csv` with `pd_file_id`,
   `sample_name`, plus `tmt_channel` for TMT, if there is no Study Information export).
 - `samples.txt`: one sample name per line, exactly as in the Mass Dynamics experiment design.
+- The CLI also writes `experiment_design.csv` (`filename`, `sample_name`, `condition`) with the
+  sample names already matching the tables. Fill in `condition` and use it as the experiment
+  design: Mass Dynamics matches the tables' `SampleName` to the design's `sample_name`.
 - Upload `protein.tsv` (and `peptide.tsv`) to Mass Dynamics as **MD Format**. With the raw
   default, run Mass Dynamics' normalisation step before comparisons: MD Format stores values
   as uploaded.

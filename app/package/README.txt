@@ -51,10 +51,11 @@ drag the folder into the window, then press Enter.)
 
 It creates an "md_format" folder inside your export folder, with sample_names.csv in it.
 Open sample_names.csv in Excel, change any names in the "Sample name" column to the names
-you want in Mass Dynamics, save (keep CSV format) and close it. Then press Enter in the
-converter window.
+you want in Mass Dynamics, fill in the "Condition" column (for example WT, KO), save (keep
+CSV format) and close it. Then press Enter in the converter window.
 
-It writes protein.tsv, peptide.tsv (label-free only) and converter_log.txt into md_format.
+It writes protein.tsv, peptide.tsv (label-free only), experiment_design.csv and
+converter_log.txt into md_format.
 
 To change names later, edit sample_names.csv and run again. To start over, delete the
 md_format folder.
@@ -63,7 +64,10 @@ md_format folder.
 5. UPLOAD TO MASS DYNAMICS
 --------------------------
 Create a new experiment, choose "MD Format" as the upload type and upload protein.tsv
-(and peptide.tsv). Use the same sample names as in sample_names.csv.
+(and peptide.tsv). At the experiment design step, upload experiment_design.csv instead of
+typing the design in. It already has the same sample names as the .tsv files, which Mass
+Dynamics needs to link the two: if the names differ, the upload is accepted but the
+intensity step fails. To change names, edit sample_names.csv and run the converter again.
 
 The converter uses PD's raw Abundance values, so run Mass Dynamics' normalisation before
 comparisons.
